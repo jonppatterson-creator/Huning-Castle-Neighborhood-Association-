@@ -1,6 +1,12 @@
 {
   "alerts": [
     {
+      "id": "manual-2026-11-29-olivias-cookies",
+      "date": "2026-11-29T17:00:00Z",
+      "subject": "Olivia's Homemade Christmas Cookies",
+      "body": "🎄 Order now for your festive celebrations!\n\n🍪 $1.50 per cookie — Pick up or delivery on Saturdays or Sundays after 2:00 PM.\n\nCookie Menu:\n\n• White Chocolate, Cranberry & Pistachio Shortbread — Buttery, nutty, and vibrant with festive colors.\n\n• Brown Butter Snickerdoodles — Elevated with rich, nutty brown butter. A warm classic.\n\n• Chocolate Peppermint Crinkle Cookies — Fudgy chocolate with festive peppermint bursts.\n\n📧 Place your order by email: s.pilarpatton@gmail.com\n\nMade with love, quality ingredients, and holiday cheer. Sweet cookies, brighter holidays! ❤️"
+    },
+    {
       "id": "manual-2026-10-luminaria-sales",
       "date": "2026-11-11T17:00:00Z",
       "subject": "Christmas Eve Luminarias: NM Women's Chorus, Scout Troops 395/1395 & AYS Now Selling",
