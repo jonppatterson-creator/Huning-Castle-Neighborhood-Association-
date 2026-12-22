@@ -1,6 +1,26 @@
 {
   "alerts": [
     {
+      "id": "manual-2026-12-22-luminaria-passes",
+      "date": "2026-12-22T18:00:00Z",
+      "subject": "Christmas Eve Vehicle Passes for Residents",
+      "body": "Watch your mailbox: an envelope with two vehicle passes per resident is being delivered on Tuesday, December 22 or Wednesday, December 23. ABQRIDE provided the passes to help you enter or leave the neighborhood on Christmas Eve before the bus tours begin.\n\nHang the pass on your rear-view mirror with the text side facing the windshield. Passes take effect when Public Safety Aides and Police Officers are staffing the barricades, at about 4:00 PM. They should recognize the pass and let you through.\n\nBest way in and out: use Silver Ave between 3:30 and 5:00 PM. There will be no barricades on Silver where it enters HCNA.\n\nWhat to expect on Thursday, December 24:\n\n• 3:30 to 5:00 PM — Barricades go up around the neighborhood.\n\n• 5:30 to 6:45 PM — Bus tour. Silver Ave can be used as an entry point, but entering and leaving will be difficult, with possible delays even with a pass.\n\n• By 7:30 PM — Barricades should all be gone and vehicles can come and go freely. Heavy vehicle and foot traffic may still cause delays.\n\nNeed extra passes? Pick them up at 1607 San Patricio SW on Tuesday or Wednesday, 8:00 AM to 8:00 PM. Look for the marked container on the porch, against the driveway-side porch wall. First come, first served, no more than 5 per resident.\n\nHave passes you won't use? Give them to neighbors who may need them for family, or return them to the box at 1607 San Patricio SW.\n\nCity street sweepers should be cleaning HCNA streets on Christmas Eve, so it is recommended not to park on the street even if you are not on the bus route.\n\nThis is the first year we are using passes, and we hope they make getting in and out between 3:30 and 5:00 PM easier. Please be patient and civil. HCNA board members are volunteers, and we share information from ABQRIDE, APD and SW Barricades as soon as we receive it.\n\nThank you to ABQRIDE for providing the passes and to APD for traffic safety. The HCNA Board wishes you and your family a wonderful and safe Christmas Eve and Day.\n\nQuestions? Email Rudy Garcia, HCNA Board President: rmgconsults@msn.com",
+      "attachment": {
+        "url": "luminaria-tour-map.pdf",
+        "label": "Download the tour route map (PDF)"
+      }
+    },
+    {
+      "id": "manual-2026-12-22-luminaria-tour",
+      "date": "2026-12-22T17:00:00Z",
+      "subject": "Luminaria Tour — Thursday, December 24",
+      "body": "The Luminaria Tour comes through our neighborhood on Christmas Eve, Thursday, December 24. Expect tour buses, a large number of vehicles and many walkers.\n\nPlan to be home before 3:30 PM, and ask your guests to do the same. The City will be setting up barricades, and it may be difficult to get into the neighborhood after that. Once the tour buses start at 5:15 PM, it may be very difficult to drive in or out.\n\nDo not park on the streets the tour buses will travel, and ask guests to park elsewhere too. City street sweepers will also be cleaning HCNA streets that day, so it is recommended to keep cars off the street even if you are not on the route.\n\nTimeline for December 24:\n\n• 3:30 PM — Barricade setup begins.\n\n• 4:00 PM — Police officers and public safety aides staff the barricades.\n\n• 5:30 PM — Buses arrive in our neighborhood by this time, with APD escorts.\n\n• 6:45 PM — Last tour bus goes through (approximate).\n\n• 7:30 PM — Barricades will most likely be gone and streets open to all vehicles, barring unforeseen circumstances.\n\nDo not remove barricades. They keep neighborhood traffic safe, and moving them is illegal. They are also very heavy and could hurt you or damage your vehicle. They stay in place until the last tour bus has gone through.\n\nAll buses will be escorted by APD motor units. Please respect the tour route for everyone's safety.\n\nOut walking? Traffic will be heavy. Wear visible clothing and carry a flashlight.\n\nAPD officers and public safety aides will be directing traffic between Old Town and our neighborhood, away from their families for most of the night. If you get a chance, please thank them.\n\nLet us show everyone who visits that night the love and joy of our neighborhood. I hope you all have a wonderful holiday filled with patience, respect, joy, and love.\n\nRudy Garcia, HCNA Board President — rmgconsults@msn.com",
+      "attachment": {
+        "url": "luminaria-tour-map.pdf",
+        "label": "Download the tour route map (PDF)"
+      }
+    },
+    {
       "id": "manual-2026-11-29-olivias-cookies",
       "date": "2026-11-29T17:00:00Z",
       "subject": "Olivia's Homemade Christmas Cookies",
